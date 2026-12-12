@@ -24,7 +24,15 @@ The initial target is Windows 11 x64, build family 26200, revision 9974 or later
 
 Use the ordinary per-user Setup installer. Do not run competing taskbar or shell replacement products concurrently. Windows security features should remain enabled.
 
-The initial installer is planned without a trusted code signature; check the signature status and SHA-256 of the actual release. Windows security policies may warn about or block unsigned software. A checksum does not prove publisher identity.
+## Windows SmartScreen warning during installation
+
+When opening the official ShellTen installer, Windows may display **"Windows protected your PC"** or identify the installer as an unrecognized app. The initial ShellTen release is not digitally signed, so this reputation-based warning can occur even for a legitimate download. It does not, by itself, mean that malware has been detected.
+
+Download ShellTen only from this repository's [official Releases page](https://github.com/prp98svt/shellten-downloads/releases) and compare the installer’s SHA-256 checksum with the value supplied for that release. The checksum verifies file integrity, not publisher identity or absence of malware.
+
+Do not disregard a specific malware detection, a checksum mismatch or a security-policy block. Keep Windows security features enabled. Unsigned updates may also display the reputation warning.
+
+[Microsoft's explanation of SmartScreen reputation](https://learn.microsoft.com/windows/apps/package-and-deploy/smartscreen-reputation).
 
 ## Documentation and support
 
