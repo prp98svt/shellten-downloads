@@ -6,7 +6,7 @@ ShellTen is an independent desktop customization application for Windows 11, des
 
 ## Download
 
-The first public release is being prepared. Official installers will appear on the [Releases page](https://github.com/prp98svt/shellten-downloads/releases).
+The first public release, 1.3.2, is being prepared. See [release notes and installer identity](RELEASE-NOTES-1.3.2.md). Official installers will appear on the [Releases page](https://github.com/prp98svt/shellten-downloads/releases).
 
 The initial edition is planned as proprietary freeware, free for personal and business use, without an account, advertising or mandatory payment. Future optional paid editions or features are possible. The application source is private; this repository is the official download and support channel.
 
