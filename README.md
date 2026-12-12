@@ -6,9 +6,9 @@ ShellTen is an independent desktop customization application for Windows 11, des
 
 ## Download
 
-The first public installer, 1.3.3, has been built. See [release notes and installer identity](RELEASE-NOTES-1.3.3.md). Official downloads are provided through the [Releases page](https://github.com/prp98svt/shellten-downloads/releases) once a release is published.
+Download the official ShellTen installer from the [Releases page](https://github.com/prp98svt/shellten-downloads/releases). See [release notes and installer identity for version 1.3.3](RELEASE-NOTES-1.3.3.md).
 
-The initial edition is planned as proprietary freeware, free for personal and business use, without an account, advertising or mandatory payment. Future optional paid editions or features are possible. The application source is private; this repository is the official download and support channel.
+The initial edition is proprietary freeware, free for personal and business use, without an account, advertising or mandatory payment. Future optional paid editions or features are possible. The application source is private; this repository is the official download and support channel.
 
 ## Features
 
@@ -43,10 +43,10 @@ ShellTen is an independent software project based in Switzerland. Project contac
 
 - [Installation, settings, updates and recovery](USER-GUIDE.md)
 - [Privacy and support information](PRIVACY.md)
-- [Proposed freeware terms for the initial release](LICENSE-DRAFT.md)
+- [Freeware license](LICENSE.md)
 - [Report ordinary bugs and request features](https://github.com/prp98svt/shellten-downloads/issues)
 - [Security reporting](SECURITY.md)
 
 Use **Settings > About > Copy public support summary** for bug reports. Check all information before posting it publicly.
 
-ShellTen is not affiliated with or endorsed by Microsoft. Original third-party license and attribution notices are included with the application. Check the final release's license terms before installing.
+ShellTen is not affiliated with or endorsed by Microsoft. Original third-party license and attribution notices are included with the application. See the [freeware license](LICENSE.md) for terms of use.

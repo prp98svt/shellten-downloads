@@ -1,6 +1,6 @@
 # Privacy and support information
 
-This page describes the reviewed application behavior for the planned initial release. It is not a completed network-traffic or legal compliance audit.
+This notice describes the data used by ShellTen 1.3.3 and the public download and support channels.
 
 ## On your computer
 
@@ -24,4 +24,4 @@ Avoid sharing sensitive material. For suspected vulnerabilities, see [Security r
 
 Project name: ShellTen (independent software project, Switzerland).
 
-For questions about personal data or requests to exercise applicable data protection rights, contact [prp98svt@gmail.com](mailto:prp98svt@gmail.com). Do not post privacy requests in public issues. Information supplied directly for support or privacy requests is used to respond to and resolve those requests. Retention and any applicable statutory obligations must be assessed in the final privacy notice. The project name is not a claim that a separate incorporated company exists. This is the current project contact; the legally required identification of the responsible party and the complete privacy notice remain subject to review before release.
+For questions about personal data or requests to exercise applicable data protection rights, contact [prp98svt@gmail.com](mailto:prp98svt@gmail.com). Do not post privacy requests in public issues. Information supplied directly for support or privacy requests is used to respond to and resolve those requests. Support information may include your email address, message, and any diagnostic information you choose to provide. Please send only information needed to address the request. You may contact the project regarding access, correction or deletion of personal data, subject to applicable law. GitHub hosts the download and issue tracker, and Gmail is used for project correspondence; their own privacy terms apply, including processing outside Switzerland. Public issues may remain accessible to other users. Local application history and preferences are managed on your computer.

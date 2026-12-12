@@ -1,6 +1,6 @@
 # ShellTen 1.3.3
 
-Initial public release candidate with integrated updates.
+Initial public release with integrated updates.
 
 ## Features
 
@@ -30,4 +30,4 @@ Windows 11 x64 build family 26200, servicing revision 9974 or later, local inter
 
 Windows may display a SmartScreen reputation warning or block unsigned software. Do not disable Windows security protections. A SHA-256 checksum verifies bytes, not publisher identity or the absence of malware.
 
-The earlier 1.3.1 version was confirmed in ordinary installed use. Actual installed operation of 1.3.3 has not yet been confirmed. The initial proprietary freeware edition is planned for free personal and business use; project contact: [prp98svt@gmail.com](mailto:prp98svt@gmail.com), Switzerland. See the [proposed freeware terms](LICENSE-DRAFT.md). Final legal identification and terms remain subject to review. See [installation and recovery](USER-GUIDE.md), [privacy](PRIVACY.md) and [security reporting](SECURITY.md).
+Ordinary installed operation of 1.3.3 has been confirmed by the project owner. ShellTen is proprietary freeware for personal and business use. Project contact: [prp98svt@gmail.com](mailto:prp98svt@gmail.com), Switzerland. See the [freeware license](LICENSE.md). See [installation and recovery](USER-GUIDE.md), [privacy](PRIVACY.md) and [security reporting](SECURITY.md).

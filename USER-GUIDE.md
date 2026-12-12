@@ -1,6 +1,6 @@
 # ShellTen - installation and everyday use
 
-This guide describes the planned initial ShellTen release. Check the actual release notes for availability and known limitations.
+This guide describes ShellTen 1.3.3. Check the release notes for known limitations and the [freeware license](LICENSE.md) before installing.
 
 ## Requirements
 
