@@ -6,7 +6,7 @@ ShellTen is an independent desktop customization application for Windows 11, des
 
 ## Download
 
-The first public release, 1.3.2, is being prepared. See [release notes and installer identity](RELEASE-NOTES-1.3.2.md). Official installers will appear on the [Releases page](https://github.com/prp98svt/shellten-downloads/releases).
+The first public installer, 1.3.3, has been built. See [release notes and installer identity](RELEASE-NOTES-1.3.3.md). Official downloads are provided through the [Releases page](https://github.com/prp98svt/shellten-downloads/releases) once a release is published.
 
 The initial edition is planned as proprietary freeware, free for personal and business use, without an account, advertising or mandatory payment. Future optional paid editions or features are possible. The application source is private; this repository is the official download and support channel.
 
@@ -17,6 +17,7 @@ The initial edition is planned as proprietary freeware, free for personal and bu
 - Customizable colors, appearance, notification area and audio controls.
 - Optional classic File Explorer context menus, Ribbon, drive grouping and available classic system folders on compatible Windows images.
 - Dark Explorer dialogs (Beta), an optional temporary appearance preview with restricted compatibility.
+- Integrated update checks, release notes and checksum-verified downloads with explicit installation approval.
 
 ## System requirements
 
