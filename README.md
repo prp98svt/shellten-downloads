@@ -35,10 +35,15 @@ Do not disregard a specific malware detection, a checksum mismatch or a security
 
 [Microsoft's explanation of SmartScreen reputation](https://learn.microsoft.com/windows/apps/package-and-deploy/smartscreen-reputation).
 
+## Project and contact
+
+ShellTen is an independent software project based in Switzerland. Project contact: [prp98svt@gmail.com](mailto:prp98svt@gmail.com). For ordinary product questions and bug reports, please use GitHub Issues. For private security or privacy matters, use the contact instructions below.
+
 ## Documentation and support
 
 - [Installation, settings, updates and recovery](USER-GUIDE.md)
 - [Privacy and support information](PRIVACY.md)
+- [Proposed freeware terms for the initial release](LICENSE-DRAFT.md)
 - [Report ordinary bugs and request features](https://github.com/prp98svt/shellten-downloads/issues)
 - [Security reporting](SECURITY.md)
 

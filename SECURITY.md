@@ -4,7 +4,7 @@ Do not report exploitable security vulnerabilities, machine identifiers, private
 
 If this repository offers GitHub's **Report a vulnerability** option under its Security tab, use it to submit a private report. See [GitHub private vulnerability reporting](https://docs.github.com/en/code-security/security-advisories/working-with-repository-security-advisories/privately-reporting-a-security-vulnerability).
 
-The private contact channel is being prepared for the first public release. Do not use an ordinary public issue for a sensitive report.
+If private vulnerability reporting is unavailable, email [prp98svt@gmail.com](mailto:prp98svt@gmail.com) with the subject **ShellTen security report**. Do not use an ordinary public issue for a sensitive report. Include only the details necessary to understand the issue; arrange an appropriate private transfer method before sending sensitive attachments.
 
 For ordinary usability problems, use the issue tracker and the application's privacy-limited public support summary.
 

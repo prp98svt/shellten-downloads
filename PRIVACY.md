@@ -20,4 +20,8 @@ Public GitHub issues and their attachments may be visible to anyone. The public 
 
 Avoid sharing sensitive material. For suspected vulnerabilities, see [Security reporting](SECURITY.md). GitHub operates the hosting platform under its own privacy terms. Local application history controls are available; uninstall may retain preferences and pins.
 
-The publisher's final privacy contact and applicable privacy terms will be provided before public release.
+## Contact and data protection requests
+
+Project name: ShellTen (independent software project, Switzerland).
+
+For questions about personal data or requests to exercise applicable data protection rights, contact [prp98svt@gmail.com](mailto:prp98svt@gmail.com). Do not post privacy requests in public issues. Information supplied directly for support or privacy requests is used to respond to and resolve those requests. Retention and any applicable statutory obligations must be assessed in the final privacy notice. The project name is not a claim that a separate incorporated company exists. This is the current project contact; the legally required identification of the responsible party and the complete privacy notice remain subject to review before release.
