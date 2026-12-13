@@ -26,6 +26,14 @@ A straightforward Setup installer gets you started. No developer tools, scripts 
 
 ShellTen is designed to fit into your daily Windows experience, not to replace Windows itself. Its optional Explorer enhancements depend on the Windows version you have installed. The classic Ribbon layout does not retain Windows 11 Explorer tabs.
 
+### Make it yours
+
+Personalize your desktop from one easy-to-use Settings window. Adjust taskbar behavior, window grouping, icon sizes, search, Start menu preferences and more.
+
+![ShellTen Settings showing taskbar appearance, window grouping and layout options](docs/images/shellten-settings.png)
+
+*ShellTen Settings in light mode. Choose the options that suit the way you work.*
+
 ## Your desktop. Your data.
 
 ShellTen has no telemetry, analytics, advertising trackers or automatic diagnostic uploads. It does not send your files, search history, application usage, machine identifiers or settings to the project.
