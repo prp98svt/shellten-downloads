@@ -10,11 +10,11 @@ ShellTen brings back the familiar taskbar, Start menu and everyday desktop exper
 
 ## Get ShellTen
 
-[**Download ShellTen 1.3.3 for Windows 11 (x64)**](https://github.com/prp98svt/shellten-downloads/releases/latest)
+[**Download ShellTen for Windows 11 (x64)**](https://github.com/prp98svt/shellten-downloads/releases/latest)
 
 A straightforward Setup installer gets you started. No developer tools, scripts or separate runtime installation are required.
 
-[Release notes](RELEASE-NOTES-1.3.3.md) · [Installation and user guide](USER-GUIDE.md) · [Freeware license](LICENSE.md)
+[Latest release notes](https://github.com/prp98svt/shellten-downloads/releases/latest) · [Installation and user guide](USER-GUIDE.md) · [Freeware license](LICENSE.md)
 
 ## A desktop that works the way you do
 
