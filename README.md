@@ -12,14 +12,17 @@ ShellTen brings back the familiar taskbar, Start menu and everyday desktop exper
 
 [**Download ShellTen for Windows 11 (x64)**](https://github.com/prp98svt/shellten-downloads/releases/latest)
 
-A straightforward Setup installer gets you started. No developer tools, scripts or separate runtime installation are required.
+Download the x64 Setup and its matching SHA-256 file. Setup includes the runtime. Run it as your usual Windows user.
+
+**Before you start**, turn off **Automatically hide the taskbar** in Windows. ShellTen cannot start while that option is on.
 
 [Latest release notes](https://github.com/prp98svt/shellten-downloads/releases/latest) · [Installation and user guide](USER-GUIDE.md) · [Freeware license](LICENSE.md)
 
 ## A desktop that works the way you do
 
 - **The familiar taskbar.** Pin your favorite applications, switch between grouped windows and see live window previews.
-- **A Start menu that feels right.** Find your applications with a classic-inspired layout and local search.
+- **Start menu folders.** Browse your Windows program folders or search for an app directly, even when its folder is closed.
+- **Notification area.** Open the arrow beside the clock to see hidden icons in a more spacious grid.
 - **Make it yours.** Customize colors and appearance to suit your desktop, with convenient access to the notification area, volume and audio devices.
 - **A more familiar File Explorer.** Bring back classic context menus and the Ribbon, with optional drive grouping and supported classic system folders on compatible Windows versions.
 - **Dark Explorer dialogs (Beta).** Try a temporary dark appearance for supported dialogs. This optional preview is still being developed.
@@ -58,7 +61,7 @@ Do not run competing taskbar or shell replacement products concurrently. Keep Wi
 
 ### A note about Windows SmartScreen
 
-The initial ShellTen release is unsigned. Windows may show **"Windows protected your PC"** or identify Setup as an unrecognized app. Such a reputation warning does not, by itself, mean malware has been detected.
+ShellTen 1.5.4 is unsigned. Windows may show **"Windows protected your PC"** or identify Setup as an unrecognized app. Such a reputation warning does not, by itself, mean malware has been detected.
 
 Only download Setup from the [official Releases page](https://github.com/prp98svt/shellten-downloads/releases) and compare its SHA-256 checksum with the value supplied for that release. A checksum verifies file integrity, not publisher identity or absence of malware. Do not disregard a specific malware detection, checksum mismatch or security-policy block. Keep Windows security features enabled. Unsigned updates may also display the warning.
 
