@@ -61,7 +61,7 @@ Do not run competing taskbar or shell replacement products concurrently. Keep Wi
 
 ### A note about Windows SmartScreen
 
-ShellTen 1.5.4 is unsigned. Windows may show **"Windows protected your PC"** or identify Setup as an unrecognized app. Such a reputation warning does not, by itself, mean malware has been detected.
+ShellTen 1.6.1 is unsigned. Windows may show **"Windows protected your PC"** or identify Setup as an unrecognized app. Such a reputation warning does not, by itself, mean malware has been detected.
 
 Only download Setup from the [official Releases page](https://github.com/prp98svt/shellten-downloads/releases) and compare its SHA-256 checksum with the value supplied for that release. A checksum verifies file integrity, not publisher identity or absence of malware. Do not disregard a specific malware detection, checksum mismatch or security-policy block. Keep Windows security features enabled. Unsigned updates may also display the warning.
 

@@ -1,6 +1,6 @@
 # ShellTen - installation and everyday use
 
-This guide describes ShellTen 1.5.4. Check the release notes for known limitations and the [freeware license](LICENSE.md) before installing.
+This guide describes ShellTen 1.6.1. Check the release notes for known limitations and the [freeware license](LICENSE.md) before installing.
 
 ## Requirements
 
@@ -26,11 +26,13 @@ Save your work, finish file operations and close Setup. Sign out of Windows and 
 
 Open **All apps** to browse program folders. Select a folder to expand or collapse it. The arrow keys navigate the list. You can search for applications inside closed folders. If an app has several launch variants, right-click its name to see the other choices.
 
-Select the arrow near the clock to see hidden notification icons. To check startup or tray behavior, open **Settings > About > View startup diagnostics**. The live tray counters show whether icon routing returned on its own or required a correction. Keep full diagnostics private.
+Select the arrow near the clock to see hidden notification icons. To check startup or tray behavior, open **Settings > About > View startup diagnostics**. The live tray counters show whether icon routing returned on its own or required a correction. If Windows repeatedly takes over the notification area, ShellTen checks whether routing returns on its own before stopping at the correction limit. If ShellTen stops, check that the original taskbars and notification icons have returned before restarting. Keep full diagnostics private.
 
 ## Explorer
 
 The classic Ribbon replaces the modern command bar on eligible images; Windows 11 tabs are not retained in the classic layout. Classic menus, drive grouping and available Control Panel folders are optional. If a Windows update changes the underlying image, an option may become unavailable while its preference is retained.
+
+When classic context menus are enabled, ShellTen checks for new File Explorer processes in the background. If a new window initially shows the Windows 11 menu, close the menu and try again once Explorer has loaded. The startup diagnostics report the number of confirmed Explorer processes. They cannot confirm which menu you saw.
 
 Dark Explorer dialogs is an explicit temporary beta. It requires Windows dark app mode and no high contrast. Exit ShellTen, restore optional native Explorer features to defaults, open a supported file Properties dialog, and use Start > ShellTen > Beta > Dark Explorer dialogs (Beta). The beta affects supported content in that dialog for up to three minutes; not all native controls are recolored. No persistent or global dark theme is promised. Bottom Details pane is not included.
 
